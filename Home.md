@@ -43,7 +43,7 @@ OR
 **markdown.md**\
 **notebooks.ipynb**
 
-## 4) Create a book out of the files given
+## 4) Build a book
 
 `jupyter-book build new_folder`
 
