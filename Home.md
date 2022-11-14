@@ -8,6 +8,9 @@ OR
 
 `conda install -c conda-forge jupyter-book`
 
+![image](https://user-images.githubusercontent.com/22230774/201555076-aaa7dd76-29e4-4716-ac8c-8db8d0432eae.png)
+
+
 ## 2) Test Installation 
 
 `jupyter-book --help`
@@ -16,10 +19,14 @@ OR
 
 `jb --help`
 
+![image](https://user-images.githubusercontent.com/22230774/201555118-f069a855-6c5f-42ee-aa47-5ea661838139.png)
+
+
 ## 3) Create a Jupyter Book
 
 `jupyter-book create new_folder/`
 
+![image](https://user-images.githubusercontent.com/22230774/201555147-133bf401-b2f3-4c83-b3c1-7aa70b47dcea.png)
 
 > new_folder is the folder containing all the file needed to make a book
 
@@ -46,6 +53,8 @@ OR
 ## 4) Build a book
 
 `jupyter-book build new_folder`
+
+![image](https://user-images.githubusercontent.com/22230774/201555179-4d128f4e-9bb5-4022-8380-1b35a4908b43.png)
 
 > This build the book using sphnix. → it executes the cells and cache the output 
 
